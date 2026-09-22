@@ -1,0 +1,27 @@
+# Local portable runtime & launcher (not needed in repo)
+python_portable/
+START_BELL_SYSTEM.bat
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging artifacts
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Legacy upload staging folder
+github_upload/
+
+# Logs & temp files
+*.log
+*.tmp
+
+# OS & editor files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

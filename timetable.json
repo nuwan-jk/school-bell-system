@@ -1,0 +1,187 @@
+{
+  "system_active": true,
+  "events": [
+    {
+      "id": 1,
+      "time": "07:25",
+      "name": "Warning Bell (පෙර සීනුව)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_warning.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 2,
+      "time": "07:30",
+      "name": "Morning Assembly (උදෑසන රැස්වීම)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_triple.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 3,
+      "time": "07:50",
+      "name": "Period 1 (1 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 4,
+      "time": "08:30",
+      "name": "Period 2 (2 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 5,
+      "time": "09:10",
+      "name": "Period 3 (3 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 6,
+      "time": "09:50",
+      "name": "Period 4 (4 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 7,
+      "time": "10:30",
+      "name": "Interval / Recess (විවේක කාලය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_interval.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 8,
+      "time": "10:50",
+      "name": "Interval Warning (විවේකය අවසන් පෙර සීනුව)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_warning.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 9,
+      "time": "10:55",
+      "name": "Period 5 (5 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 10,
+      "time": "11:35",
+      "name": "Period 6 (6 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 11,
+      "time": "12:15",
+      "name": "Period 7 (7 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 12,
+      "time": "12:55",
+      "name": "Period 8 (8 වන කාලච්ඡේදය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_single.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    },
+    {
+      "id": 13,
+      "time": "13:30",
+      "name": "School Dismissal (පාසල නිමාවිය)",
+      "enabled": true,
+      "days": [1, 2, 3, 4, 5],
+      "sounds": {
+        "intro": "sounds/bell_double.wav",
+        "sinhala": "",
+        "tamil": "",
+        "english": "",
+        "outro": ""
+      }
+    }
+  ]
+}
